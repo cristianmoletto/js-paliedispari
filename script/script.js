@@ -39,8 +39,8 @@ Dichiariamo chi ha vinto.
 
 
 
-const sceltaTipo = "pari";
-const numeroScelto = 4;
+const sceltaTipo = prompt("Scrivi pari o dispari");
+const numeroScelto = parseInt(prompt("Scrivi un numero da 1 a 6"));
 const randomNumber = getRandomInt(1, 6);
 
 const somma = numeroScelto + randomNumber;
