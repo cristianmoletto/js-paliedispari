@@ -15,12 +15,12 @@ NON USARE SPLIT E REVERSE!!! TUTTO CON CICLO FOR
 const palindroma = isPalindrom("onorarono")
 console.log(palindroma)
 
-function isPalindrom (parola) {    
+function isPalindrom(parola) {
 
     let palindrom = false;
 
-    for (let i=0; i<parola.length/2; i++){
-        palindrom = parola[i] === parola[parola.length-i-1];
+    for (let i = 0; i < parola.length / 2; i++) {
+        palindrom = parola[i] === parola[parola.length - i - 1];
     }
 
     return palindrom
@@ -36,3 +36,35 @@ Sommiamo i due numeri
 Stabiliamo se la somma dei due numeri è pari o dispari (usando una funzione)
 Dichiariamo chi ha vinto.
 */
+
+
+
+const sceltaTipo = "pari";
+const numeroScelto = 4;
+const randomNumber = getRandomInt(1, 6);
+
+const somma = numeroScelto + randomNumber;
+const risultato = pariOrDispari(somma);
+
+let message = "";
+if (risultato === "pari") {
+    message = "Hai vinto!";
+} else {
+    message = "Hai perso";
+}
+
+console.log(message)
+
+function getRandomInt(min, max) {
+    const minCeiled = Math.ceil(min);
+    const maxFloored = Math.floor(max);
+    return Math.floor(Math.random() * (maxFloored - minCeiled) + minCeiled);
+}
+
+function pariOrDispari (somma) {
+    if (somma % 2 === 0){
+        return "pari";
+    } else {
+        return "dispari";
+    }
+}
