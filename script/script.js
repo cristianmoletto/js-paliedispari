@@ -12,20 +12,17 @@ NON USARE SPLIT E REVERSE!!! TUTTO CON CICLO FOR
  * 
 */
 
-const palindroma = isPalindrom("onorarono")
-console.log(palindroma)
+// const palindroma = isPalindrom("radar")
+// console.log(palindroma)
 
-function isPalindrom(parola) {
 
-    let palindrom = false;
-
-    for (let i = 0; i < parola.length / 2; i++) {
-        palindrom = parola[i] === parola[parola.length - i - 1];
-    }
-
-    return palindrom
-}
-
+// function isPalindrom(parola){
+//     let palindrom = true;
+//     for (let i = 0; i < parola.length/2 && palindrom === true; i++){
+//         palindrom = parola[i] === parola[parola.length - i - 1];
+//     }
+//     return palindrom;
+// }
 
 /* ESERCIZIO 2
 
@@ -38,33 +35,49 @@ Dichiariamo chi ha vinto.
 */
 
 
+// const sceltaTipo = prompt("Scrivi pari o dispari");
+// const numeroScelto = parseInt(prompt("Scrivi un numero da 1 a 6"));
+// const randomNumber = getRandomInt(1, 6);
 
-const sceltaTipo = prompt("Scrivi pari o dispari");
-const numeroScelto = parseInt(prompt("Scrivi un numero da 1 a 6"));
-const randomNumber = getRandomInt(1, 6);
+// const somma = numeroScelto + randomNumber;
+// const risultato = pariOrDispari(somma);
 
-const somma = numeroScelto + randomNumber;
-const risultato = pariOrDispari(somma);
+// let message = "";
+// if (risultato === "pari") {
+//     message = "Hai vinto!";
+// } else {
+//     message = "Hai perso";
+// }
 
-let message = "";
-if (risultato === "pari") {
-    message = "Hai vinto!";
-} else {
-    message = "Hai perso";
-}
+// console.log(message)
 
-console.log(message)
+// function getRandomInt(min, max) {
+//     const minCeiled = Math.ceil(min);
+//     const maxFloored = Math.floor(max);
+//     return Math.floor(Math.random() * (maxFloored - minCeiled) + minCeiled);
+// }
 
-function getRandomInt(min, max) {
-    const minCeiled = Math.ceil(min);
-    const maxFloored = Math.floor(max);
-    return Math.floor(Math.random() * (maxFloored - minCeiled) + minCeiled);
-}
+// function pariOrDispari(somma) {
+//     if (somma % 2 === 0) {
+//         return "pari";
+//     } else {
+//         return "dispari";
+//     }
+// }
 
-function pariOrDispari (somma) {
-    if (somma % 2 === 0){
-        return "pari";
-    } else {
-        return "dispari";
-    }
-}
+
+// Girare una parola con ciclo for
+
+// let word = reverseWord("pecorino");
+
+// function reverseWord (parola) {
+    
+//     let reversedWord = "";
+
+//     for (let i = parola.length - 1; i >= 0; i--) {
+//         reversedWord += parola[i];
+//     }
+
+//     console.log(reversedWord)
+
+// }
